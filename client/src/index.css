@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #8b5cf6;
+  --color-primary-dark: #7c3aed;
+  --color-primary-light: rgba(139, 92, 246, 0.16);
+  --color-secondary: #38bdf8;
+  --color-accent: #f472b6;
+  --color-positive: #34d399;
+  --color-negative: #fb7185;
+  --color-neutral: #94a3b8;
+  --color-bg: #020617;
+  --color-surface: rgba(15, 23, 42, 0.72);
+  --color-border: rgba(148, 163, 184, 0.22);
+  --color-text-primary: #e2e8f0;
+  --color-text-secondary: #94a3b8;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+code, pre {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.app-shell .bg-white {
+  background-color: rgba(15, 23, 42, 0.72) !important;
+}
+
+.app-shell .bg-gray-50 {
+  background-color: rgba(15, 23, 42, 0.56) !important;
+}
+
+.app-shell .bg-gray-100 {
+  background-color: rgba(30, 41, 59, 0.72) !important;
+}
+
+.app-shell .border-\[var\(--color-border\)\] {
+  border-color: var(--color-border) !important;
+}
+
+.app-shell input,
+.app-shell textarea,
+.app-shell select {
+  color: var(--color-text-primary);
+  background-color: rgba(15, 23, 42, 0.82);
+}
+
+.app-shell input::placeholder,
+.app-shell textarea::placeholder {
+  color: #64748b;
+}
